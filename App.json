@@ -1,0 +1,13 @@
+
+{
+  "expo": {
+    "name": "KHAN TRADING PRO",
+    "slug": "khan-trading-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.khantradingpro.app"
+    }
+  }
+}
